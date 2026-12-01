@@ -145,7 +145,7 @@ The commands below assume:
 
 ### Important
 
-Use the original v0.4.6 package is final for Freemium version. You can become my sponsor to get the access to private repos :)
+Use the original v0.4.6 package is final Freemium version. But not the FINAL final version as plugin is in continuous develop. You can become a sponsor to get the access to private repos, where I shareother plugins :)
 
 For a private repository, recipients must be invited collaborators and accept the invitation before downloading through their signed-in GitHub account. This document does not assume a v0.4.6 GitHub Release or download URL exists.
 
